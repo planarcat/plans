@@ -1,7 +1,7 @@
 # AI 聊天 — 本地服务端方案（独立目录）
 
 **文档版本**：001-rev3  
-**基于文档**：无（新开子项目）；与 **`Plans/ai-chat-client/最终实现计划.md`** 中桌面 MVP **范围分离**。  
+**基于文档**：无（新开子项目）；与 **`Plans/ai-chat-client/v0.0.0/最终实现计划.md`** 中桌面 MVP **范围分离**。  
 **日期**：2026-03-28  
 **状态**：过程稿（执行与定案 **以同目录 [`最终实现计划.md`](./最终实现计划.md) 为准**；若与 **`最终实现计划.md`** 冲突，**以执行稿为准**）  
 
@@ -81,7 +81,7 @@ DeepSeek（云端）
 | **推荐默认** | **Node + TypeScript + Hono**（或 Fastify）；`fetch` 流式 POST DeepSeek。 |
 | **备选** | **Python + FastAPI**：`httpx` 流式转发。 |
 
-依赖策略对齐 **`ai-chat-client/plan-006`**：**stable、可跑优先**；`pnpm` + 锁文件。  
+依赖策略对齐 **`Plans/ai-chat-client/v0.0.0/plan-006-直接产出与最新依赖.md`**：**stable、可跑优先**；`pnpm` + 锁文件。  
 
 ### 五、DeepSeek 对接（现阶段唯一供应商）
 
@@ -141,4 +141,4 @@ DeepSeek（云端）
 
 ---
 
-*客户端 MVP 仍以 **`Plans/ai-chat-client/最终实现计划.md`** 为准；本地 BFF 以 **`Plans/ai-chat-server/最终实现计划.md`** 为准。*
+*客户端 MVP 仍以 **`Plans/ai-chat-client/v0.0.0/最终实现计划.md`** 为准；本地 BFF 以 **`Plans/ai-chat-server/v0.0.0/最终实现计划.md`** 为准。*

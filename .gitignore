@@ -1,0 +1,11 @@
+# Secrets & local env (plans may add code later)
+.env
+.env.*
+!.env.example
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Dependencies (if you add Node projects under this repo)
+node_modules/

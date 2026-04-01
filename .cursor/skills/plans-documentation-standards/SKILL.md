@@ -1,12 +1,11 @@
 ---
 name: plans-documentation-standards
 description: >-
-  Applies the Plans workspace conventions for Markdown plan/design documents:
-  required section order (用户原问 → 解析与构思 → 具体方案), grouped under
-  project/vX.Y.Z with plan-001…plan-N and a single 最终实现计划.md per version
-  folder; v0.0.0 greenfield vs v0.0.1+ maintain on existing codebase; in-place
-  final-plan updates only within each vX.Y.Z. Use when writing or revising files
-  under Plans/, plan-XXX, 最终实现计划, vX.Y.Z, 过程稿, 双轨, or when the user cites 文档编写规范.
+  Applies the Plans workspace: Markdown plans only—no app implementation in
+  Plans/. Section order (用户原问 → 解析与构思 → 具体方案), projects under
+  project/vX.Y.Z, dual-track plan-001…plan-N vs one 最终实现计划.md per folder;
+  in-place final-plan updates. Use when writing plans under Plans/, or user says
+  文档编写规范, 双轨, 过程稿, 仅文档不含代码.
 ---
 
 # Plans 文档编写规范（Agent 执行稿）
@@ -14,6 +13,14 @@ description: >-
 ## 适用范围
 
 工作区 **`Plans/`** 内需长期维护的 **规范类 / 计划类** Markdown（需求、分版计划、设计说明、最终实现计划等）。**完整条文与修订历史** 以仓库内 **`文档编写规范.md`** 为准；若与该文件冲突，**以 `文档编写规范.md` 为准**。执行任务前应用 **Read** 打开该文件核对细节。
+
+## 工作区边界（必守）
+
+**`Plans` 只做计划与方案文档，不做具体实现。**
+
+- **不要** 在 `Plans/` 下创建 `package.json`、业务 `src/`、`node_modules`、锁文件或可运行服务；**不要** 在本仓撰写实现仓专属的 `docs/API.md` 正文（除非用户明确允许）。  
+- **要做** 的事：写 / 改 `plan-XXX.md`、`最终实现计划.md`、`文档编写规范.md` 等；终稿里可 **约定** 独立代码仓应交付何物、如何验收。  
+- 用户若 **明确要求** 在 `Plans` 下放代码，从其指令；**默认** 遵守 **`文档编写规范.md` §0.0**。
 
 ## 分组：`<项目名>/vX.Y.Z/`
 
@@ -78,6 +85,7 @@ description: >-
 
 ## 自检清单（交付前）
 
+- [ ] **未** 在 `Plans/` 内加入实现工程（`package.json`、业务源码、`node_modules` 等）— **除非用户明确要求**  
 - [ ] 文档已放在正确的 **`vX.Y.Z/`**；写稿口径符合 **新建（v0.0.0）** 或 **迭代（v0.0.1+）** 约定  
 - [ ] 三节顺序：**用户原问 → 解析与构思 → 具体方案**（元数据位置符合约定）  
 - [ ] 影响落地的定案已写入该版本目录下的 **`最终实现计划.md`**（若存在）  

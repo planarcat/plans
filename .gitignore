@@ -7,5 +7,8 @@
 Thumbs.db
 .DS_Store
 
-# Dependencies (if you add Node projects under this repo)
+# Dependencies（`Plans` 默认不放实现工程；见 `文档编写规范.md` §0.0）
 node_modules/
+
+# 误置于本仓的实现目录（应删或移到独立代码仓后从 ignore 移除）
+ai-chat-server/v0.0.1/
